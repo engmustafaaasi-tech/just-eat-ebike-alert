@@ -38,3 +38,8 @@ jobs:
 
           print(result)
           PY
+
+
+          on:
+          workflow_dispatch:
+          push:
